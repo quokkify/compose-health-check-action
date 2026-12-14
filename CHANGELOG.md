@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.2](https://github.com/quokkify/compose-health-check-action/compare/v2.4.1...v2.4.2) (2026-12-14)
+
+
+### 📦 Dependencies
+
+* **github-actions:** update dorny/test-reporter digest to cfe4f46 ([#150](https://github.com/quokkify/compose-health-check-action/issues/150)) ([19ef252](https://github.com/quokkify/compose-health-check-action/commit/19ef252e13242a6b2e493243fd0da05bbf322e52))
+
 ## [2.4.1](https://github.com/quokkify/compose-health-check-action/compare/v2.4.0...v2.4.1) (2026-11-21)
 
 <!-- project-toolkit:release-notes v2 -->
