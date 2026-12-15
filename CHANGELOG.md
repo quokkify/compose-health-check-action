@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.4.2](https://github.com/quokkify/compose-health-check-action/compare/v2.4.1...v2.4.2) (2026-12-15)
+
+<!-- project-toolkit:release-notes v2 source=27b6cee3691658322e52e6ebfe02ba431a7d3fc3 -->
+**At a glance:** 8 internal
+
+<details><summary>Internal changes (8 PRs)</summary>
+
+**Dependencies**
+
+- dorny/test-reporter d1b5dff → cfe4f46 ([#150](https://github.com/quokkify/compose-health-check-action/pull/150))
+
+**Maintenance**
+
+- **release:** switch to the dev → main release flow ([#155](https://github.com/quokkify/compose-health-check-action/pull/155))
+- **template:** update shared project template ([#147](https://github.com/quokkify/compose-health-check-action/pull/147), [#148](https://github.com/quokkify/compose-health-check-action/pull/148), [#151](https://github.com/quokkify/compose-health-check-action/pull/151), [#153](https://github.com/quokkify/compose-health-check-action/pull/153), [#154](https://github.com/quokkify/compose-health-check-action/pull/154))
+- **workflows:** run pull request checks for dev as well as main ([#149](https://github.com/quokkify/compose-health-check-action/pull/149))
+
+</details>
+
 ## [2.4.1](https://github.com/quokkify/compose-health-check-action/compare/v2.4.0...v2.4.1) (2026-11-21)
 
 <!-- project-toolkit:release-notes v2 -->
